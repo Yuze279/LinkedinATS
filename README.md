@@ -1,2 +1,2 @@
 # LinkedinATS
-testing some additional features for linkedin using CIRCEL
+testing some additional features for linkedin using CIRCLE
